@@ -190,6 +190,13 @@ h2 {
 }
 .result-count { margin-bottom: 4px; color: var(--muted); font-size: .78rem; }
 
+.search-status {
+  margin: 0 0 18px;
+  color: var(--muted);
+  font-size: .9rem;
+  text-align: center;
+}
+
 .results-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
