@@ -190,11 +190,39 @@ h2 {
 }
 .result-count { margin-bottom: 4px; color: var(--muted); font-size: .78rem; }
 
-/* Part 2 will add image cards to this responsive grid. */
 .results-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
   gap: 18px;
+}
+
+.result-card {
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  background: var(--panel);
+  color: var(--ink);
+  text-decoration: none;
+  box-shadow: 0 8px 24px rgba(35, 57, 47, .04);
+  transition: transform .2s, box-shadow .2s;
+}
+.result-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 30px rgba(35, 57, 47, .1);
+}
+.result-image {
+  display: block;
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  background: var(--mint);
+}
+.result-caption {
+  margin: 0;
+  padding: 14px 15px;
+  font-size: .86rem;
+  font-weight: 600;
+  line-height: 1.45;
 }
 
 .empty-state {
@@ -206,6 +234,7 @@ h2 {
   background: rgba(255, 254, 250, .55);
   text-align: center;
 }
+.empty-state[hidden] { display: none; }
 .empty-icon {
   display: grid;
   place-items: center;

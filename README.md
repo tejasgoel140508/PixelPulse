@@ -1,3 +1,3 @@
 # FrameFind
 
-FrameFind will let people search for images by topic and browse the results in a responsive visual grid. I chose a botanical green and warm-paper palette to make the interface feel calm and editorial rather than like a generic search page. The large serif headline gives the app a distinct visual identity and makes the purpose clear before users interact. I also added quick-pick topic chips and a helpful empty state so first-time visitors know where to begin.
+FrameFind lets people search Wikimedia Commons by topic and browse matching images in a responsive visual grid. Search results show a caption and result count, and each card links to its full-size image. The botanical green and warm-paper palette gives the app a calm, editorial feel; quick-pick topic chips and an empty state help first-time visitors get started.
