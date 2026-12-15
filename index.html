@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FrameFind — a calm space to explore images by topic.">
+  <title>FrameFind — Find a fresh perspective</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="FrameFind home">
+      <span class="brand-mark" aria-hidden="true">F</span>
+      <span>framefind<span class="brand-period">.</span></span>
+    </a>
+    <span class="header-note">A little inspiration, one search away</span>
+  </header>
+
+  <main class="page-shell">
+    <section class="intro" aria-labelledby="page-title">
+      <p class="eyebrow">YOUR VISUAL FIELD GUIDE</p>
+      <h1 id="page-title">Find a fresh<br><em>perspective.</em></h1>
+      <p class="intro-copy">Explore the world through images. Start with a place, a feeling, or anything you're curious about.</p>
+    </section>
+
+    <section class="search-panel" aria-label="Image search">
+      <form id="search-form" class="search-form">
+        <label for="search-input">What would you like to discover?</label>
+        <div class="search-row">
+          <div class="input-wrap">
+            <span class="search-symbol" aria-hidden="true">⌕</span>
+            <input id="search-input" name="query" type="search" placeholder="Try “quiet coastal towns”..." autocomplete="off">
+          </div>
+          <button id="search-button" type="button">Search <span aria-hidden="true">↗</span></button>
+        </div>
+      </form>
+      <div class="quick-picks" aria-label="Suggested searches">
+        <span class="quick-label">QUICK PICKS</span>
+        <button class="chip" type="button">Botanical</button>
+        <button class="chip" type="button">Architecture</button>
+        <button class="chip" type="button">Slow living</button>
+        <button class="chip" type="button">Wild places</button>
+      </div>
+    </section>
+
+    <section class="results-section" aria-labelledby="results-heading">
+      <div class="results-heading-row">
+        <div>
+          <p class="eyebrow">THE COLLECTION</p>
+          <h2 id="results-heading">Your discoveries</h2>
+        </div>
+        <p id="result-count" class="result-count">0 images found</p>
+      </div>
+      <div id="results" class="results-grid" aria-live="polite"></div>
+      <div id="empty-state" class="empty-state">
+        <span class="empty-icon" aria-hidden="true">✳</span>
+        <p class="empty-title">Your next favourite image starts here.</p>
+        <p class="empty-copy">Enter a topic above or choose a quick pick to begin exploring.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>FRAMEFIND <span class="brand-period">•</span> VISUAL CURIOSITY, COLLECTED</span>
+    <span>Made for the curious.</span>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
